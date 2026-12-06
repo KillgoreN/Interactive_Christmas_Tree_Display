@@ -98,14 +98,3 @@ Each lighting mode calls `brightness()` every frame and scales its colours by th
 5. **Lighting modes (keys 1–3).** The mode loops: read `slider.brightness()`, compute the colour of every LED for this frame, scale by brightness, and send the frame to the strip's 27 LEDs.
 6. **Song toggle (key 4).** The first press starts *Jingle Bell Rock*: the program steps through the note list and drives the piezo speakers on GPIO 26. The second press acts as an off button and stops the music.
 7. **Return and repeat.** A new keypress ends a running lighting mode, and a second press of key 4 ends the music (dashed arrows). Either way the program returns to step 3, so you can switch modes at any time.
-
-## 4. Repository files
-
-| File | Purpose |
-|---|---|
-| `__main__.py` | entry point: setup, key-to-mode dictionary, main loop |
-| `keypad.py` | reads the membrane keypad and signals key presses |
-| `slider.py` | ADS1115 reading of the slide pot, returned as brightness 0.0–1.0 |
-| `ws2812Theo.py`, `ws2812Nick.py`, `ws2812EJ.py` | the three LED lighting modes |
-| `JINGLE_BELL_ROCK.py` | the song played on the piezo speakers |
-
