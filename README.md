@@ -44,8 +44,8 @@ A Raspberry Pi 5 drives a laser-cut green acrylic Christmas tree (15 in tall) fr
 2. Get the code:
 
    ```bash
-   git clone https://github.com/KillgoreN/Final-Project-Due-December-4th-.git
-   cd Final-Project-Due-December-4th-
+   git clone https://github.com/KillgoreN/Interactive_Christmas_Tree_Display.git
+   cd Interactive_Christmas_Tree_Display
    ```
 
 3. Install the libraries:
